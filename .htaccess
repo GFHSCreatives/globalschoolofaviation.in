@@ -1,0 +1,16 @@
+# Used only when served by Apache/LiteSpeed (e.g. Hostinger); ignored by GitHub Pages.
+<IfModule mod_headers.c>
+  <FilesMatch "^(index\.html)$">
+    Header append Link "</llms.txt>; rel=\"alternate\"; type=\"text/markdown\", </index.md>; rel=\"alternate\"; type=\"text/markdown\""
+    Header append Vary "Accept"
+  </FilesMatch>
+  <FilesMatch "^index\.md$">
+    Header set Content-Type "text/markdown; charset=utf-8"
+  </FilesMatch>
+</IfModule>
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_ACCEPT} text/markdown
+  RewriteRule ^$ /index.md [L]
+</IfModule>
+AddType text/markdown .md

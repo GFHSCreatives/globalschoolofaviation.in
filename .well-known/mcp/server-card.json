@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "name": "in.globalschoolofaviation/website",
+  "title": "Global School of Aviation",
+  "version": "1.0.0",
+  "description": "Information about Global School of Aviation courses, centres (Chennai, Pune, Kochi) and admissions. Tools are exposed in-browser through WebMCP (navigator.modelContext); there is no remote MCP endpoint.",
+  "websiteUrl": "https://globalschoolofaviation.in/",
+  "documentationUrl": "https://globalschoolofaviation.in/llms.txt",
+  "remotes": [
+    { "type": "webmcp", "url": "https://globalschoolofaviation.in/" }
+  ],
+  "endpoint": "https://globalschoolofaviation.in/",
+  "capabilities": { "tools": { "listChanged": false } }
+}
